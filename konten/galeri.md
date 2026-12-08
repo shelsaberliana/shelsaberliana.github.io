@@ -1,6 +1,6 @@
 ---
 judul: Galeri Render
-ringkasan: Render dari proyek desain lanskap. Klik gambar untuk memperbesar.
+ringkasan: Render dan video 3D dari proyek desain. Klik gambar untuk memperbesar.
 ---
 
 ## Waterfront Park Kantor Desa Sepaso Timur
@@ -32,6 +32,6 @@ ringkasan: Render dari proyek desain lanskap. Klik gambar untuk memperbesar.
 ![Jalur jogging](gambar/rth-kampus-itk/jalur-jogging.jpg)
 ![Pemandangan ke arah danau](gambar/rth-kampus-itk/view-danau.jpg)
 
-## Kawasan Heritage Desa Budaya Pampang
+## Bontang Techno Park
 
-![Visualisasi kawasan](gambar/studio/pampang-visualisasi.jpg)
+![Video 3D kawasan per zona](gambar/bontang-techno-park/video-render.mp4)

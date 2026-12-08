@@ -1,24 +1,12 @@
 ---
 judul: Karya Studio Perencanaan dan Perancangan
-ringkasan: Kumpulan karya studio selama kuliah di PWK ITK, dari rencana detail tata ruang sampai rancangan kawasan heritage.
+ringkasan: Kumpulan karya studio selama kuliah di PWK ITK, dari rencana detail tata ruang sampai rancangan kawasan olahraga.
 lokasi: Kalimantan Timur
 untuk: Mata kuliah studio, PWK Institut Teknologi Kalimantan
 peran: Anggota kelompok studio
-tag: Studio, Rancang kawasan, RDTR, Poster
-sampul: gambar/studio/pampang-visualisasi.jpg
+tag: Studio, RDTR, Rencana tata ruang, Poster
+sampul: gambar/studio/poster-rdtr-batu-sopang.jpg
 ---
-
-## Kawasan Heritage Desa Budaya Pampang
-
-Studio rancang kawasan untuk Desa Budaya Pampang. Rancangan ini menyusun rencana tata bangunan dan lingkungan yang menjaga identitas budaya kawasan sambil mengembangkan ruang publik dan potensi wisatanya.
-
-![Kawasan Heritage Budaya Pampang](gambar/studio/pampang-heritage.jpg)
-![Analisis iklim makro](gambar/studio/pampang-iklim-makro.jpg)
-![Analisis kebisingan dan view](gambar/studio/pampang-kebisingan-view.jpg)
-![Analisis fisik lahan](gambar/studio/pampang-fisik-lahan.jpg)
-![Pembagian blok kawasan](gambar/studio/pampang-blok-kawasan.jpg)
-![Perencanaan sub blok kawasan](gambar/studio/pampang-sub-blok.jpg)
-![Visualisasi kawasan](gambar/studio/pampang-visualisasi.jpg)
 
 ## Poster studio
 

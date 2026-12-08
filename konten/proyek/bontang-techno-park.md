@@ -37,5 +37,7 @@ Hubungan antarfungsi disusun dalam bubble diagram, lalu dikelompokkan ke dalam z
 
 ![Siteplan](gambar/bontang-techno-park/siteplan.jpg)
 
+![Video 3D kawasan per zona: pendukung, manajemen, serta inkubator dan laboratorium](gambar/bontang-techno-park/video-render.mp4)
+
 ![Rencana sirkulasi kendaraan](gambar/bontang-techno-park/sirkulasi-kendaraan.jpg)
 ![Rencana jaringan listrik](gambar/bontang-techno-park/jaringan-listrik.jpg)
