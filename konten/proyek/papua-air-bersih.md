@@ -1,55 +1,56 @@
 ---
-judul: Masterplan dan Pilot Project Air Bersih Kawasan Transmigrasi Lereh
-ringkasan: Tim 13 Ekspedisi Patriot ITB menyusun masterplan air bersih 2026–2046 untuk Distrik Yapsi dan membangun pilot project air bersih di Kampung Bumi Sahaja.
+judul: Clean Water Masterplan and Pilot Project, Lereh Transmigration Area
+ringkasan: Team 13 of the ITB Patriot Expedition prepared a 2026–2046 clean water masterplan for Yapsi District and built a clean water pilot project in Bumi Sahaja Village.
 tahun: 2026
-lokasi: Distrik Yapsi, Kabupaten Jayapura, Papua
-program: Ekspedisi Patriot ITB × Kementerian Transmigrasi RI
-peran: Anggota Tim 13 Infrastruktur Air Bersih
-tim: 5 orang, diketuai Ir. Nurrohman Wijaya, Ph.D.
+lokasi: Yapsi District, Jayapura Regency, Papua
+program: ITB Patriot Expedition × Ministry of Transmigration of the Republic of Indonesia
+peran: Member, Team 13 Clean Water Infrastructure
+tim: 5 people, led by Ir. Nurrohman Wijaya, Ph.D.
 alat: ArcGIS, Microsoft Excel, Google Sheets
-tag: Air bersih, Survei lapangan, GIS, Kawasan transmigrasi
+tag: Clean water, Field survey, GIS, Transmigration area
 sampul: gambar/papua-air-bersih/peresmian-pilot-project.jpg
 ---
 
-## Konteks
+## Context
 
-Kawasan Transmigrasi Lereh di Distrik Yapsi terdiri dari enam satuan permukiman transmigrasi dan tiga kampung masyarakat asli Papua, dengan 8.025 penduduk di wilayah seluas 1.166 km². Tim Ekspedisi Patriot 2025 mencatat bahwa jaringan air bersih yang pernah dibangun pemerintah sudah rusak dan belum ada pengelola air di tingkat kampung. Tim 13 Ekspedisi Patriot ITB 2026 melanjutkan temuan tersebut.
+The Lereh Transmigration Area in Yapsi District consists of six transmigration settlement units and three indigenous Papuan villages, with 8,025 residents across 1,166 km². The 2025 Patriot Expedition team found that the piped water network previously built by the government was no longer working and that no village had a body to manage its water supply. Team 13 of the 2026 ITB Patriot Expedition followed up on these findings.
 
-Dengan tim yang hanya lima orang, saya terlibat di kedua output utama tim: masterplan air bersih dan pilot project.
+## Data collection
 
-## Pengumpulan data
+- Household questionnaire survey of 318 respondents in nine villages
+- Field observation, measurement, and mapping
+- Water quality testing with the Papua Regional Health Laboratory
+- Focus group discussions (FGD) at the district level (7 September 2026) and the regency level (13 October 2026)
 
-- Survei kuesioner rumah tangga kepada 318 responden di sembilan kampung
-- Observasi, pengukuran lapangan, dan pemetaan
-- Uji kualitas air bersama Laboratorium Kesehatan Daerah Papua
-- FGD I tingkat distrik (7 September 2026) dan FGD II tingkat kabupaten (13 Oktober 2026)
+The survey showed that more than 97% of households had no access to piped water.
 
-Hasil survei menunjukkan lebih dari 97% rumah tangga belum terlayani air perpipaan.
+![District-level FGD](gambar/papua-air-bersih/fgd-1-distrik.jpg)
+![Regency-level FGD with Jayapura Regency government agencies](gambar/papua-air-bersih/fgd-2-kabupaten.jpg)
 
-![FGD I tingkat distrik](gambar/papua-air-bersih/fgd-1-distrik.jpg)
-![FGD II tingkat kabupaten bersama OPD Kabupaten Jayapura](gambar/papua-air-bersih/fgd-2-kabupaten.jpg)
+## Output 1: Clean Water Supply Masterplan for Yapsi District, 2026–2046
 
-## Output 1: Masterplan Penyediaan Air Bersih Distrik Yapsi 2026–2046
+The masterplan applies the Jayapura Regency Drinking Water Supply System Master Plan (RISPAM) at the area level and serves as the technical basis for the pilot project. I prepared the land use plan map of Yapsi District for this document.
 
-Masterplan ini menjabarkan Rencana Induk Sistem Penyediaan Air Minum (RISPAM) Kabupaten Jayapura di tingkat kawasan dan menjadi dasar teknis pilot project. Saya membuat peta pola ruang Distrik Yapsi untuk dokumen ini.
+![Land use plan map of Yapsi District (ArcGIS)](gambar/papua-air-bersih/peta-pola-ruang-yapsi.jpg)
 
-![Sampul dokumen masterplan](gambar/papua-air-bersih/sampul-masterplan.jpg)
-![Peta pola ruang Distrik Yapsi (ArcGIS)](gambar/papua-air-bersih/peta-pola-ruang-yapsi.jpg)
+## Output 2: Clean water pilot project in Bumi Sahaja Village
 
-## Output 2: Pilot project air bersih di Kampung Bumi Sahaja
+The pilot project built a tower holding two 1,100-liter water tanks and about 480 m of HDPE pipe, supplying five public facilities in Bumi Sahaja Village (SP 2), including a community health post and a school.
 
-Pilot project membangun menara penyangga dua tangki air 1.100 L dan pipa HDPE sepanjang ±480 m yang mengalirkan air ke lima fasilitas umum di Kampung Bumi Sahaja (SP 2), termasuk puskesmas pembantu dan sekolah.
+![3D model of the water tower](gambar/papua-air-bersih/model-3d-menara-air.jpg)
 
-![Model 3D menara penyangga dua tangki air](gambar/papua-air-bersih/model-3d-menara-air.jpg)
+![Casting the tower structure](gambar/papua-air-bersih/pengecoran-menara-air.jpg)
+![HDPE pipeline](gambar/papua-air-bersih/pipa-hdpe.jpg)
+![Pilot project inauguration](gambar/papua-air-bersih/peresmian-pilot-project.jpg)
 
-![Pengecoran menara air](gambar/papua-air-bersih/pengecoran-menara-air.jpg)
-![Jalur pipa HDPE](gambar/papua-air-bersih/pipa-hdpe.jpg)
-![Peresmian pilot project](gambar/papua-air-bersih/peresmian-pilot-project.jpg)
+## Project documents
 
-![Sampul laporan akhir](gambar/papua-air-bersih/sampul-laporan-akhir.jpg)
+![Masterplan document](gambar/papua-air-bersih/sampul-masterplan.jpg)
+![Final report](gambar/papua-air-bersih/sampul-laporan-akhir.jpg)
 
-## Liputan media
+## Media coverage
 
-- [Kompas.com](https://nasional.kompas.com/read/2026/11/19/14492321/tep-itb-hadirkan-akses-air-bersih-bagi-pustu-dan-sekolah-di-lereh-jayapura) (19 November 2026)
-- [Antaranews.com](https://m.antaranews.com/berita/5865107/tep-itb-alirkan-air-bersih-ke-pustu-dan-sekolah-di-jayapura)
-- [Detik.com](https://news.detik.com/berita/d-8761582/tep-itb-bangun-pipa-480-meter-alirkan-air-bersih-ke-pustu-sekolah-lereh)
+- [ITB News](https://itb.ac.id/news/expanding-access-to-clean-water-for-public-facilities-in-papua-itb-patriot-expedition-team-13-inaugurates-pilot-project-in-the-lereh-transmigration-area/64035)
+- [Kompas.com](https://nasional.kompas.com/read/2026/11/19/14492321/tep-itb-hadirkan-akses-air-bersih-bagi-pustu-dan-sekolah-di-lereh-jayapura) (in Indonesian)
+- [Antaranews.com](https://m.antaranews.com/berita/5865107/tep-itb-alirkan-air-bersih-ke-pustu-dan-sekolah-di-jayapura) (in Indonesian)
+- [Detik.com](https://news.detik.com/berita/d-8761582/tep-itb-bangun-pipa-480-meter-alirkan-air-bersih-ke-pustu-sekolah-lereh) (in Indonesian)

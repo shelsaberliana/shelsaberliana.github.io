@@ -1,50 +1,52 @@
 ---
-judul: Perancangan RTH Kampus ITK dengan Konsep Visual Connection with Nature
-ringkasan: Tugas akhir: merancang ruang terbuka hijau kampus berdasarkan preferensi 98 mahasiswa yang dianalisis dengan PCA.
+judul: Campus Green Open Space Design: Visual Connection with Nature
+ringkasan: Undergraduate thesis. A green open space design for the ITK campus, based on the preferences of 98 students analyzed with principal component analysis (PCA).
 tahun: 2025
-lokasi: Kampus Institut Teknologi Kalimantan, Balikpapan
-untuk: Tugas akhir S1 Perencanaan Wilayah dan Kota
-peran: Penulis dan perancang
+lokasi: Institut Teknologi Kalimantan campus, Balikpapan
+program: Undergraduate thesis, Urban and Regional Planning
+peran: Author and designer
 alat: ArcGIS, SPSS, SketchUp, Enscape
-tag: Desain lanskap, RTH, Riset preferensi, PCA
+tag: Landscape design, Green open space, Preference research, PCA
 sampul: gambar/rth-kampus-itk/amfiteater.jpg
 ---
 
-## Pertanyaan
+## Research question
 
-Bagaimana ruang terbuka hijau (RTH) kampus bisa dirancang supaya benar-benar dipakai mahasiswa dan mendukung kenyamanan psikologis mereka? Tugas akhir ini memakai pendekatan *Visual Connection with Nature*, yaitu desain yang menghadirkan hubungan visual dengan alam.
+How can a campus green open space be designed so that students actually use it and feel comfortable there? The thesis uses the *Visual Connection with Nature* approach, which designs for visual contact with natural elements.
 
-## Metode
+## Method
 
-1. Identifikasi elemen lanskap dan potensi RTH lewat observasi dan analisis tapak
-2. Kuesioner preferensi kepada 98 mahasiswa aktif ITK
-3. Analisis data dengan Principal Component Analysis (PCA) di SPSS
-4. Perancangan RTH di zona prioritas
+1. Identify landscape elements and green open space potential through observation and site analysis
+2. Preference questionnaire for 98 active ITK students
+3. Principal component analysis (PCA) in SPSS
+4. Design of the priority zones
 
-## Temuan
+## Findings
 
-- Sebagian besar zona kampus, seperti Gedung C, D, E, F, G, Laboratorium Terpadu II, dan ISSC, belum memenuhi kriteria teknis RTH menurut Permen ATR/BPN No. 14 Tahun 2022.
-- 85% mahasiswa jarang memakai RTH yang ada. Mereka lebih menyukai RTH dengan pohon peneduh, ruang belajar terbuka, area sosial, jalur jogging, dan bangku taman.
-- PCA menghasilkan enam komponen preferensi yang mewakili 79,84% total varian. Komponen terbesar adalah koneksi visual dengan alam (38,79%).
+- Most campus zones, including Buildings C, D, E, F, and G, Integrated Laboratory II, and ISSC, do not meet the technical criteria for green open space in Minister of Agrarian Affairs and Spatial Planning Regulation No. 14 of 2022.
+- 85% of students rarely use the existing green open spaces. They prefer spaces with shade trees, outdoor study areas, social areas, jogging tracks, and benches.
+- PCA produced six preference components that explain 79.84% of the total variance. The largest component is visual connection with nature (38.79%).
 
-![Peta persebaran softscape](gambar/rth-kampus-itk/peta-softscape.jpg)
-![Peta persebaran hardscape](gambar/rth-kampus-itk/peta-hardscape.jpg)
-![Peta pedestrian](gambar/rth-kampus-itk/peta-pedestrian.jpg)
+![Softscape distribution map](gambar/rth-kampus-itk/peta-softscape.jpg)
+![Hardscape distribution map](gambar/rth-kampus-itk/peta-hardscape.jpg)
+![Pedestrian network map](gambar/rth-kampus-itk/peta-pedestrian.jpg)
 
-## Desain
+## Design
 
-Desain difokuskan pada empat zona prioritas: jalur pedestrian yang teduh, area sosial yang menghadap danau, vegetasi berlapis, serta air mancur, gazebo, dan kolam ikan sebagai focal point visual.
+The design focuses on four priority zones: shaded pedestrian paths, social areas facing the lake, layered planting, and a fountain, gazebo, and fish pond as visual focal points.
 
-![Amfiteater dengan kanopi](gambar/rth-kampus-itk/amfiteater-atas.jpg)
-![Kanopi dan tribun duduk](gambar/rth-kampus-itk/kanopi-dan-tribun.jpg)
-![Ruang duduk di bawah pergola](gambar/rth-kampus-itk/ruang-duduk-pergola.jpg)
-![Taman di sekitar Gedung C](gambar/rth-kampus-itk/taman-gedung-c.jpg)
-![Jalur pedestrian](gambar/rth-kampus-itk/jalur-pedestrian.jpg)
-![Taman di sekitar Gedung D](gambar/rth-kampus-itk/taman-gedung-d.jpg)
-![Area duduk di tepi danau](gambar/rth-kampus-itk/tepi-danau.jpg)
-![Jalur jogging](gambar/rth-kampus-itk/jalur-jogging.jpg)
-![Pemandangan ke arah danau](gambar/rth-kampus-itk/view-danau.jpg)
+![Render video](gambar/rth-kampus-itk/video-render.mp4)
 
-## Publikasi
+![Amphitheater from above](gambar/rth-kampus-itk/amfiteater-atas.jpg)
+![Canopy and seating steps](gambar/rth-kampus-itk/kanopi-dan-tribun.jpg)
+![Seating under the pergola](gambar/rth-kampus-itk/ruang-duduk-pergola.jpg)
+![Garden around Building C](gambar/rth-kampus-itk/taman-gedung-c.jpg)
+![Pedestrian path](gambar/rth-kampus-itk/jalur-pedestrian.jpg)
+![Garden around Building D](gambar/rth-kampus-itk/taman-gedung-d.jpg)
+![Lakeside seating](gambar/rth-kampus-itk/tepi-danau.jpg)
+![Jogging track](gambar/rth-kampus-itk/jalur-jogging.jpg)
+![View toward the lake](gambar/rth-kampus-itk/view-danau.jpg)
 
-Artikel dari tugas akhir ini ditulis bersama dosen pembimbing, Ariyaningsih, S.T., M.Sc., Ph.D., dan dipresentasikan pada Seminar Nasional Pembangunan Wilayah dan Kota Berkelanjutan ke-3, PWK Universitas Trisakti (2025).
+## Publication
+
+A paper based on this thesis, co-authored with my supervisor, Ariyaningsih, S.T., M.Sc., Ph.D., was presented at the 3rd National Seminar on Sustainable Regional and Urban Development, Universitas Trisakti (2025).

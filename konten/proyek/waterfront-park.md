@@ -1,61 +1,61 @@
 ---
-judul: Waterfront Park Kantor Desa Sepaso Timur
-ringkasan: Desain taman tepi sungai seluas ±2.218 m² di samping kantor desa, dibuat atas permintaan kepala desa.
+judul: Sepaso Timur Waterfront Park
+ringkasan: Design of a 2,218 m² riverside park beside the Sepaso Timur Village Office, East Kutai.
 tahun: 2026
-lokasi: Desa Sepaso Timur, Kutai Timur, Kalimantan Timur
-untuk: Pemerintah Desa Sepaso Timur
-peran: Perancang (dikerjakan sendiri)
+lokasi: Sepaso Timur Village, East Kutai Regency, East Kalimantan
+untuk: Sepaso Timur Village Government
+peran: Sole designer
 alat: SketchUp, D5 Render
-status: Desain selesai, pembangunan bertahap sesuai anggaran desa
-tag: Desain lanskap, Waterfront, RTH
+status: Design completed; construction is phased according to the village budget
+tag: Landscape design, Waterfront, Green open space
 sampul: gambar/waterfront-park/promenade-tepi-sungai.jpg
 ---
 
-## Latar belakang
+## Background
 
-Saat saya bekerja sebagai staf pelayanan di Kantor Desa Sepaso Timur, kepala desa meminta saya merancang taman di lahan kosong di samping kantor desa. Lahannya berupa urugan tanah laterit yang berbatasan dengan sungai di tiga sisi, dengan kantor desa dan perpustakaan di sisi masuknya.
+The village government planned to turn the vacant lot beside its office into a public park. I prepared the design while working as a public service officer at the office. The site is compacted laterite fill, bordered by the river on three sides, with the village office and library at the entrance.
 
-Lahan ini punya pemandangan sungai yang bagus, terutama saat sore. Masalahnya, sungai di sini dihuni buaya, jadi desain harus menjaga jarak yang aman antara pengunjung dan air.
+The site has good views of the river, especially in the late afternoon. However, the river is home to crocodiles, so the design had to keep a safe distance between visitors and the water.
 
-![Kondisi tapak sebelum dirancang (foto drone)](gambar/waterfront-park/tapak-eksisting.jpg)
-![Gambaran umum tapak](gambar/waterfront-park/gambaran-umum-tapak.jpg)
+![Site before design (drone photo)](gambar/waterfront-park/tapak-eksisting.jpg)
+![Site overview](gambar/waterfront-park/gambaran-umum-tapak.jpg)
 
-## Konsep
+## Concept
 
-Konsepnya waterfront park. Sungai menjadi daya tarik utama taman, sementara keamanan dijaga lewat pengaturan jarak, vegetasi penyangga, dan pembatas sehingga pengunjung tidak bersentuhan langsung dengan air.
+The park treats the river as its main attraction while keeping visitors safely away from the water through setbacks, buffer planting, and barriers.
 
-## Analisis tapak dan respon desain
+## Site analysis and design response
 
-- **Matahari.** Sisi barat mendapat cahaya sore. Pohon peneduh bertajuk lebar ditanam ke arah barat tanpa menutup pandangan ke sungai, dan pergola dengan bugenvil di zona tengah memberi bayangan.
-- **Angin.** Angin dominan datang dari utara dengan kecepatan ringan. Ketapang kencana dan angsana ditanam di batas utara sebagai penahan angin, dan jalur jogging dibuat melingkar.
-- **Vegetasi.** Penanaman dibuat berlapis: pohon peneduh, perdu (pucuk merah), serta semak dan herba yang cocok dengan iklim tropis dan tepi sungai.
-- **Zonasi.** Kawasan dibagi menjadi zona entrance di sisi timur, ruang terbuka hijau, area bermain, dan promenade tepi sungai. Sirkulasi dibuat radial dari satu focal point.
+- **Sun.** The west side receives afternoon sun. Broad-canopy shade trees are planted on the west side without blocking the river view, and a bougainvillea pergola shades the central zone.
+- **Wind.** Light prevailing winds come from the north. Ketapang kencana and angsana trees along the northern edge act as a windbreak, and the jogging track follows a loop.
+- **Vegetation.** Planting is layered: shade trees, shrubs (pucuk merah), and ground cover suited to a tropical riverside setting.
+- **Zoning.** The park is divided into an entrance zone on the east side, a green open space, a play area, and a riverside promenade. Paths radiate from a single focal point.
 
-![Analisis matahari](gambar/waterfront-park/analisis-matahari.jpg)
-![Analisis angin](gambar/waterfront-park/analisis-angin.jpg)
-![Peletakan vegetasi](gambar/waterfront-park/peletakan-vegetasi.jpg)
-![Zonasi dan sirkulasi](gambar/waterfront-park/zonasi-sirkulasi.jpg)
+![Sun analysis](gambar/waterfront-park/analisis-matahari.jpg)
+![Wind analysis](gambar/waterfront-park/analisis-angin.jpg)
+![Planting plan](gambar/waterfront-park/peletakan-vegetasi.jpg)
+![Zoning and circulation](gambar/waterfront-park/zonasi-sirkulasi.jpg)
 
-## Promenade tepi sungai
+## Riverside promenade
 
-Lahan ini dulu punya dermaga yang jarang dipakai, karena warga kini lebih banyak memakai jalur darat, dan akses langsung ke sungai berisiko. Fungsinya saya alihkan menjadi promenade selebar ±4–5 m dengan paving, bangku beton memanjang untuk menikmati pemandangan sungai, railing kayu dan besi, serta vegetasi riparian (bambu, pandan air, iris air) sebagai penyangga antara promenade dan sungai.
+The site had an old jetty that was rarely used, since residents now travel mostly by road and direct access to the river is risky. I converted it into a paved promenade about 4–5 m wide, with long concrete benches facing the river, wood and steel railings, and riparian planting (bamboo, water pandan, and water iris) as a buffer between the promenade and the river.
 
-![Respon desain promenade](gambar/waterfront-park/respon-promenade.jpg)
+![Promenade design response](gambar/waterfront-park/respon-promenade.jpg)
 
-## Hasil desain
+## Design
 
-![Video render (D5 Render)](gambar/waterfront-park/video-render.mp4)
+![Render video (D5 Render)](gambar/waterfront-park/video-render.mp4)
 
-![Zona entrance](gambar/waterfront-park/zona-entrance.jpg)
-![Focal point di zona tengah](gambar/waterfront-park/focal-point.jpg)
-![Jalur promenade](gambar/waterfront-park/jalur-promenade.jpg)
-![Zona bermain](gambar/waterfront-park/zona-bermain.jpg)
-![Pembatas tepi sungai](gambar/waterfront-park/pembatas-sungai.jpg)
+![Entrance zone](gambar/waterfront-park/zona-entrance.jpg)
+![Focal point in the central zone](gambar/waterfront-park/focal-point.jpg)
+![Promenade path](gambar/waterfront-park/jalur-promenade.jpg)
+![Play area](gambar/waterfront-park/zona-bermain.jpg)
+![Riverside barrier](gambar/waterfront-park/pembatas-sungai.jpg)
 ![Gazebo](gambar/waterfront-park/gazebo.jpg)
-![Bangku dan pergola](gambar/waterfront-park/bangku-pergola.jpg)
-![Bangku taman](gambar/waterfront-park/bangku-taman.jpg)
-![Tampak atas (bird's eye view)](gambar/waterfront-park/birds-eye-view.jpg)
+![Benches and pergola](gambar/waterfront-park/bangku-pergola.jpg)
+![Park bench](gambar/waterfront-park/bangku-taman.jpg)
+![Bird's-eye view](gambar/waterfront-park/birds-eye-view.jpg)
 
 ## Status
 
-Desain sudah selesai. Pembangunannya dilakukan bertahap mengikuti ketersediaan anggaran desa.
+The design is complete. Construction is being carried out in phases as village funds become available.

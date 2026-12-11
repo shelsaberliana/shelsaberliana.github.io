@@ -14,8 +14,8 @@
 
   // Urutan dan label kotak "fakta" di halaman proyek
   var FACTS = [
-    ["tahun", "Tahun"], ["lokasi", "Lokasi"], ["untuk", "Untuk"], ["program", "Program"],
-    ["peran", "Peran"], ["tim", "Tim"], ["alat", "Software"], ["status", "Status"]
+    ["tahun", "Year"], ["lokasi", "Location"], ["untuk", "Client"], ["program", "Program"],
+    ["peran", "Role"], ["tim", "Team"], ["alat", "Software"], ["status", "Status"]
   ];
 
   /* ---------- helpers ---------- */
@@ -156,8 +156,8 @@
   }
 
   function fail(el, err) {
-    el.innerHTML = '<p class="loading">Konten gagal dimuat: ' + esc(err.message) +
-      ". Jika membuka file langsung dari laptop, jalankan lewat server lokal (lihat PANDUAN-EDIT.md).</p>";
+    el.innerHTML = '<p class="loading">Content could not be loaded: ' + esc(err.message) +
+      ". If you opened the file directly from your computer, run it through a local server (see PANDUAN-EDIT.md).</p>";
   }
 
   /* ---------- footer & profil ---------- */
@@ -179,8 +179,8 @@
       '<p class="eyebrow">' + esc(m.peran || "") + "</p>" +
       "<h1>" + esc(m.judul_beranda || m.nama || "") + "</h1>" +
       '<p class="lead">' + inline(m.ringkasan || "") + "</p>" +
-      '<div class="btns"><a class="btn btn-dark" href="#proyek">Lihat proyek</a>' +
-      '<a class="btn btn-line" href="tentang.html">Tentang saya</a></div></div>' +
+      '<div class="btns"><a class="btn btn-dark" href="#proyek">View projects</a>' +
+      '<a class="btn btn-line" href="tentang.html">About me</a></div></div>' +
       '<div class="hero-img"><img src="' + esc(m.gambar_beranda || "") + '" alt=""></div></div>';
     var grid = document.getElementById("cards");
     loadProjects().then(function (ps) {
@@ -200,7 +200,7 @@
       var facts = FACTS.filter(function (f) { return m[f[0]]; }).map(function (f) {
         return "<dt>" + f[1] + "</dt><dd>" + inline(m[f[0]]) + "</dd>";
       }).join("");
-      root.innerHTML = '<div class="p-hero"><a class="back" href="index.html#proyek">← Semua proyek</a>' +
+      root.innerHTML = '<div class="p-hero"><a class="back" href="index.html#proyek">← All projects</a>' +
         "<h1>" + esc(m.judul || slug) + "</h1>" +
         (m.ringkasan ? '<p class="lead">' + inline(m.ringkasan) + "</p>" : "") + tags(m) +
         (m.sampul ? '<div class="p-cover"><img src="' + esc(m.sampul) + '" alt="' + esc(m.judul || "") + '" data-lb></div>' : "") +
@@ -209,7 +209,7 @@
       if (nextSlug) {
         get(FILE.proyek(nextSlug)).then(function (t) {
           var nm = parseDoc(t).meta;
-          document.getElementById("next").innerHTML = '<span>Proyek berikutnya</span><a href="proyek.html?p=' +
+          document.getElementById("next").innerHTML = '<span>Next project</span><a href="proyek.html?p=' +
             encodeURIComponent(nextSlug) + '">' + esc(nm.judul || nextSlug) + " →</a>";
         }).catch(function () {});
       }
@@ -232,18 +232,18 @@
     if (m.email) contacts.push('<li>Email: <a href="mailto:' + esc(m.email) + '">' + esc(m.email) + "</a></li>");
     if (m.linkedin) contacts.push('<li>LinkedIn: <a href="' + esc(m.linkedin) + '" target="_blank" rel="noopener">' +
       esc(m.linkedin.replace(/^https?:\/\/(www\.)?/, "")) + "</a></li>");
-    if (m.lokasi) contacts.push("<li>Lokasi: " + inline(m.lokasi) + "</li>");
+    if (m.lokasi) contacts.push("<li>Location: " + inline(m.lokasi) + "</li>");
     root.innerHTML = '<div class="photo">' + (m.foto ? '<img src="' + esc(m.foto) + '" alt="' + esc(m.nama || "") + '">' : "") +
       '</div><div class="md"><h1>' + esc(m.nama || "") + '</h1><p class="role">' + esc(m.peran || "") + "</p>" +
-      md(profil.body) + "<h2>Kontak</h2><ul class=\"contact-list\">" + contacts.join("") + "</ul></div>";
+      md(profil.body) + "<h2>Contact</h2><ul class=\"contact-list\">" + contacts.join("") + "</ul></div>";
   }
 
   /* ---------- lightbox ---------- */
   function lightbox() {
     var box = document.createElement("div");
     box.className = "lb";
-    box.innerHTML = '<button class="x" aria-label="Tutup">×</button><button class="prev" aria-label="Sebelumnya">‹</button>' +
-      '<img alt=""><div class="cap"></div><button class="next" aria-label="Berikutnya">›</button>';
+    box.innerHTML = '<button class="x" aria-label="Close">×</button><button class="prev" aria-label="Previous">‹</button>' +
+      '<img alt=""><div class="cap"></div><button class="next" aria-label="Next">›</button>';
     document.body.appendChild(box);
     var img = box.querySelector("img"), cap = box.querySelector(".cap"), list = [], pos = 0;
     function show(k) {

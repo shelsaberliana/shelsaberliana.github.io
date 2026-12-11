@@ -1,39 +1,39 @@
 ---
 nama: Shelsa Indah Berliana
-peran: Perencana Wilayah dan Kota
-judul_beranda: Perencanaan wilayah, riset lapangan, dan desain ruang terbuka hijau
-ringkasan: Lulusan S1 Perencanaan Wilayah dan Kota Institut Teknologi Kalimantan (2025). Pengalaman saya ada di survei dan perencanaan infrastruktur dasar di kawasan transmigrasi, pelayanan di kantor desa, serta desain ruang terbuka hijau.
+peran: Urban and Regional Planner
+judul_beranda: Urban and regional planning, from field survey to design
+ringkasan: Urban and Regional Planning graduate (Institut Teknologi Kalimantan, 2025) with field experience in clean water planning for transmigration areas, village government services, and public open space design. Skilled in ArcGIS, SPSS, SketchUp, and D5 Render.
 gambar_beranda: gambar/waterfront-park/promenade-tepi-sungai.jpg
 foto: gambar/profil/foto.jpg
 email: sasaindah7600@gmail.com
 linkedin: https://www.linkedin.com/in/shelsa-berliana
-lokasi: Kalimantan Timur, siap pindah ke Jabodetabek
+lokasi: East Kalimantan, Indonesia (open to relocating to Greater Jakarta)
 ---
 
-Saya lulusan Perencanaan Wilayah dan Kota dari Institut Teknologi Kalimantan. Sebagian besar pekerjaan saya setelah lulus berada di lapangan: survei rumah tangga, diskusi dengan pemerintah daerah, dan perencanaan air bersih di kawasan transmigrasi di Kalimantan Utara dan Papua.
+I hold a bachelor's degree in Urban and Regional Planning from Institut Teknologi Kalimantan. Since graduating, most of my work has been in the field: household surveys, discussions with local governments, and clean water planning for transmigration areas in North Kalimantan and Papua.
 
-Saya juga pernah bekerja enam bulan sebagai staf pelayanan di Kantor Desa Sepaso Timur. Di sana saya melihat langsung bagaimana program pemerintah diterima warga, dan saya mendapat kesempatan merancang taman tepi sungai untuk desa tersebut.
+I also worked for six months as a public service officer at the Sepaso Timur Village Office, where I saw how government programs reach residents day to day. During that time, I designed a riverside park for the village.
 
-## Pengalaman
+## Experience
 
-- **Tim 13 Infrastruktur Air Bersih, Ekspedisi Patriot ITB × Kementerian Transmigrasi RI** (Agustus – November 2026). Kawasan Transmigrasi Lereh, Kabupaten Jayapura.
-- **Staf Pelayanan, Kantor Desa Sepaso Timur** (Januari – Juni 2026). Kutai Timur, Kalimantan Timur.
-- **Anggota Tim, Ekspedisi Patriot Kalimantan Utara** (Agustus – Desember 2025). Kawasan Transmigrasi Salimbatu, Kabupaten Bulungan.
-- **Tim Perencana, Bontang Techno Park** (Juni – September 2025). Kota Bontang.
-- **Kerja Praktik, Bapelitbang Kabupaten Penajam Paser Utara** (Juni – Agustus 2024).
+- **Team Member, Clean Water Infrastructure (Team 13), ITB Patriot Expedition × Ministry of Transmigration** (August–November 2026). Lereh Transmigration Area, Jayapura Regency, Papua.
+- **Public Service Officer, Sepaso Timur Village Office** (January–June 2026). East Kutai Regency, East Kalimantan.
+- **Team Member, Patriot Expedition North Kalimantan** (August–December 2025). Salimbatu Transmigration Area, Bulungan Regency.
+- **Planning Team Member, Bontang Techno Park** (June–September 2025). Bontang City, East Kalimantan.
+- **Intern, Regional Development Planning, Research and Development Agency (Bapelitbang) of Penajam Paser Utara Regency** (June–August 2024).
 
-## Pendidikan
+## Education
 
-- **S1 Perencanaan Wilayah dan Kota, Institut Teknologi Kalimantan** (lulus 2025, IPK 3,37)
-- Pertukaran mahasiswa di Universitas Brawijaya (2023)
+- **Bachelor's degree in Urban and Regional Planning, Institut Teknologi Kalimantan** (2025, GPA 3.37/4.00)
+- Student exchange at Universitas Brawijaya (2023)
 
-## Keahlian
+## Skills
 
-- **GIS dan data:** ArcGIS, SPSS, Microsoft Excel, Google Sheets
-- **Desain dan visualisasi:** SketchUp, D5 Render, Enscape
-- **Bahasa:** Indonesia, Inggris (TOEFL ITP 553)
+- **GIS and data:** ArcGIS, SPSS, Microsoft Excel, Google Sheets
+- **Design and visualization:** SketchUp, D5 Render, Enscape
+- **Languages:** Indonesian (native), English (TOEFL ITP 553)
 
-## Karya tulis dan liputan media
+## Publications and media
 
-- Artikel bersama dosen pembimbing, Ariyaningsih, S.T., M.Sc., Ph.D., dipresentasikan pada Seminar Nasional Pembangunan Wilayah dan Kota Berkelanjutan ke-3, PWK Universitas Trisakti (2025).
-- Kegiatan Tim 13 di Lereh diliput oleh [Kompas.com](https://nasional.kompas.com/read/2026/11/19/14492321/tep-itb-hadirkan-akses-air-bersih-bagi-pustu-dan-sekolah-di-lereh-jayapura), [Antaranews.com](https://m.antaranews.com/berita/5865107/tep-itb-alirkan-air-bersih-ke-pustu-dan-sekolah-di-jayapura), dan [Detik.com](https://news.detik.com/berita/d-8761582/tep-itb-bangun-pipa-480-meter-alirkan-air-bersih-ke-pustu-sekolah-lereh) (November 2026).
+- Co-authored a paper with my thesis supervisor, Ariyaningsih, S.T., M.Sc., Ph.D., presented at the 3rd National Seminar on Sustainable Regional and Urban Development, Universitas Trisakti (2025).
+- The Team 13 pilot project in Lereh was covered by [ITB News](https://itb.ac.id/news/expanding-access-to-clean-water-for-public-facilities-in-papua-itb-patriot-expedition-team-13-inaugurates-pilot-project-in-the-lereh-transmigration-area/64035), [Kompas.com](https://nasional.kompas.com/read/2026/11/19/14492321/tep-itb-hadirkan-akses-air-bersih-bagi-pustu-dan-sekolah-di-lereh-jayapura), [Antaranews.com](https://m.antaranews.com/berita/5865107/tep-itb-alirkan-air-bersih-ke-pustu-dan-sekolah-di-jayapura), and [Detik.com](https://news.detik.com/berita/d-8761582/tep-itb-bangun-pipa-480-meter-alirkan-air-bersih-ke-pustu-sekolah-lereh) (2026).

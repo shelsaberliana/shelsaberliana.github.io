@@ -1,37 +1,39 @@
 ---
-judul: Galeri Render
-ringkasan: Render dan video 3D dari proyek desain. Klik gambar untuk memperbesar.
+judul: Gallery
+ringkasan: Renders and 3D videos from my design projects. Select an image to enlarge it.
 ---
 
-## Waterfront Park Kantor Desa Sepaso Timur
+## Sepaso Timur Waterfront Park
 
-![Video render](gambar/waterfront-park/video-render.mp4)
+![Render video](gambar/waterfront-park/video-render.mp4)
 
-![Promenade tepi sungai](gambar/waterfront-park/promenade-tepi-sungai.jpg)
-![Zona entrance](gambar/waterfront-park/zona-entrance.jpg)
-![Focal point di zona tengah](gambar/waterfront-park/focal-point.jpg)
-![Jalur promenade](gambar/waterfront-park/jalur-promenade.jpg)
-![Zona bermain](gambar/waterfront-park/zona-bermain.jpg)
-![Pembatas tepi sungai](gambar/waterfront-park/pembatas-sungai.jpg)
+![Riverside promenade](gambar/waterfront-park/promenade-tepi-sungai.jpg)
+![Entrance zone](gambar/waterfront-park/zona-entrance.jpg)
+![Focal point in the central zone](gambar/waterfront-park/focal-point.jpg)
+![Promenade path](gambar/waterfront-park/jalur-promenade.jpg)
+![Play area](gambar/waterfront-park/zona-bermain.jpg)
+![Riverside barrier](gambar/waterfront-park/pembatas-sungai.jpg)
 ![Gazebo](gambar/waterfront-park/gazebo.jpg)
-![Bangku dan pergola](gambar/waterfront-park/bangku-pergola.jpg)
-![Bangku taman](gambar/waterfront-park/bangku-taman.jpg)
-![Tampak atas](gambar/waterfront-park/birds-eye-view.jpg)
+![Benches and pergola](gambar/waterfront-park/bangku-pergola.jpg)
+![Park bench](gambar/waterfront-park/bangku-taman.jpg)
+![Bird's-eye view](gambar/waterfront-park/birds-eye-view.jpg)
 
-## RTH Kampus ITK
+## ITK Campus Green Open Space
 
-![Amfiteater dengan kanopi](gambar/rth-kampus-itk/amfiteater.jpg)
-![Amfiteater dilihat dari atas](gambar/rth-kampus-itk/amfiteater-atas.jpg)
-![Kanopi dan tribun duduk](gambar/rth-kampus-itk/kanopi-dan-tribun.jpg)
-![Ruang duduk di bawah pergola](gambar/rth-kampus-itk/ruang-duduk-pergola.jpg)
-![Taman di sekitar Gedung C](gambar/rth-kampus-itk/taman-gedung-c.jpg)
-![Jalur pedestrian](gambar/rth-kampus-itk/jalur-pedestrian.jpg)
-![Taman di sekitar Gedung D](gambar/rth-kampus-itk/taman-gedung-d.jpg)
-![Taman di sekitar Gedung D](gambar/rth-kampus-itk/taman-gedung-d-2.jpg)
-![Area duduk di tepi danau](gambar/rth-kampus-itk/tepi-danau.jpg)
-![Jalur jogging](gambar/rth-kampus-itk/jalur-jogging.jpg)
-![Pemandangan ke arah danau](gambar/rth-kampus-itk/view-danau.jpg)
+![Render video](gambar/rth-kampus-itk/video-render.mp4)
+
+![Amphitheater with canopy](gambar/rth-kampus-itk/amfiteater.jpg)
+![Amphitheater from above](gambar/rth-kampus-itk/amfiteater-atas.jpg)
+![Canopy and seating steps](gambar/rth-kampus-itk/kanopi-dan-tribun.jpg)
+![Seating under the pergola](gambar/rth-kampus-itk/ruang-duduk-pergola.jpg)
+![Garden around Building C](gambar/rth-kampus-itk/taman-gedung-c.jpg)
+![Pedestrian path](gambar/rth-kampus-itk/jalur-pedestrian.jpg)
+![Garden around Building D](gambar/rth-kampus-itk/taman-gedung-d.jpg)
+![Garden around Building D, second view](gambar/rth-kampus-itk/taman-gedung-d-2.jpg)
+![Lakeside seating](gambar/rth-kampus-itk/tepi-danau.jpg)
+![Jogging track](gambar/rth-kampus-itk/jalur-jogging.jpg)
+![View toward the lake](gambar/rth-kampus-itk/view-danau.jpg)
 
 ## Bontang Techno Park
 
-![Video 3D kawasan per zona](gambar/bontang-techno-park/video-render.mp4)
+![3D video by zone](gambar/bontang-techno-park/video-render.mp4)

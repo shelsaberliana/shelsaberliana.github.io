@@ -1,43 +1,43 @@
 ---
-judul: Rencana Tapak Bontang Techno Park
-ringkasan: Analisis tapak dan rencana tapak kawasan techno park di Kota Bontang, dari peta kondisi fisik sampai rencana infrastruktur.
+judul: Bontang Techno Park Site Plan
+ringkasan: Site analysis and site plan for a techno park in Bontang, from physical condition mapping to infrastructure planning.
 tahun: 2025
-lokasi: Kota Bontang, Kalimantan Timur
-program: Proyek bersama tim dosen PWK Institut Teknologi Kalimantan
-peran: Anggota tim perencana
+lokasi: Bontang City, East Kalimantan
+program: Joint project with the ITK Urban and Regional Planning faculty
+peran: Planning team member
 alat: ArcGIS, SketchUp, Enscape
-tag: Rencana tapak, Analisis tapak, GIS
+tag: Site planning, Site analysis, GIS
 sampul: gambar/bontang-techno-park/siteplan.jpg
 ---
 
-## Analisis tapak
+## Site analysis
 
-Analisis dimulai dari posisi kawasan terhadap kota, lalu kondisi fisik lahannya.
+The analysis started with the site's position within the city, followed by its physical conditions.
 
-- **Lokasi dan konektivitas:** hubungan kawasan dengan jaringan jalan, kawasan industri, kampus, dan pelabuhan di Kota Bontang
-- **Kondisi fisik:** topografi, kontur, kemiringan lereng, daerah aliran sungai, dan kerapatan vegetasi
-- **Iklim:** orientasi matahari dan arah angin
+- **Location and connectivity:** links to the road network, industrial areas, campuses, and the port in Bontang
+- **Physical conditions:** topography, contours, slope, watersheds, and vegetation density
+- **Climate:** sun orientation and wind direction
 
-Hasilnya digabung menjadi peta zonasi lahan potensial untuk menentukan bagian tapak yang paling layak dibangun.
+These layers were combined into a map of developable land to identify the most suitable parts of the site.
 
-![Lokasi kawasan](gambar/bontang-techno-park/lokasi.jpg)
-![Konektivitas kawasan](gambar/bontang-techno-park/konektivitas-kawasan.jpg)
-![Kemiringan lereng](gambar/bontang-techno-park/kemiringan.jpg)
-![Orientasi matahari](gambar/bontang-techno-park/orientasi-matahari.jpg)
-![Arah angin](gambar/bontang-techno-park/arah-angin.jpg)
-![Zonasi lahan potensial](gambar/bontang-techno-park/zonasi-lahan-potensial.jpg)
+![Site location](gambar/bontang-techno-park/lokasi.jpg)
+![Regional connectivity](gambar/bontang-techno-park/konektivitas-kawasan.jpg)
+![Slope](gambar/bontang-techno-park/kemiringan.jpg)
+![Sun orientation](gambar/bontang-techno-park/orientasi-matahari.jpg)
+![Wind direction](gambar/bontang-techno-park/arah-angin.jpg)
+![Developable land zoning](gambar/bontang-techno-park/zonasi-lahan-potensial.jpg)
 
-## Program ruang
+## Space programming
 
-Hubungan antarfungsi disusun dalam bubble diagram, lalu dikelompokkan ke dalam zona pendukung, zona manajemen, zona inkubator, dan zona riset. Kebutuhan parkir dihitung dari perkiraan 500 pengunjung harian (50 mobil dan 125 motor) mengacu pada pedoman teknis Ditjen Perhubungan Darat. Hasilnya, area parkir dan sirkulasi minimal 1.340,6 m².
+Relationships between functions were mapped in a bubble diagram and grouped into support, management, incubator, and research zones. Parking demand was estimated from 500 daily visitors (50 cars and 125 motorcycles) following the technical guidelines of the Directorate General of Land Transportation, which gives a minimum parking and circulation area of 1,340.6 m².
 
-![Bubble diagram hubungan antarfungsi](gambar/bontang-techno-park/bubble-diagram.jpg)
+![Bubble diagram of functional relationships](gambar/bontang-techno-park/bubble-diagram.jpg)
 
-## Rencana tapak dan infrastruktur
+## Site plan and infrastructure
 
-![Siteplan](gambar/bontang-techno-park/siteplan.jpg)
+![Site plan](gambar/bontang-techno-park/siteplan.jpg)
 
-![Video 3D kawasan per zona: pendukung, manajemen, serta inkubator dan laboratorium](gambar/bontang-techno-park/video-render.mp4)
+![3D video by zone: support, management, and incubator and laboratory](gambar/bontang-techno-park/video-render.mp4)
 
-![Rencana sirkulasi kendaraan](gambar/bontang-techno-park/sirkulasi-kendaraan.jpg)
-![Rencana jaringan listrik](gambar/bontang-techno-park/jaringan-listrik.jpg)
+![Vehicle circulation plan](gambar/bontang-techno-park/sirkulasi-kendaraan.jpg)
+![Electrical network plan](gambar/bontang-techno-park/jaringan-listrik.jpg)
