@@ -13,7 +13,7 @@ sampul: gambar/waterfront-park/promenade-tepi-sungai.jpg
 
 ## Background
 
-The village government planned to turn the vacant lot beside its office into a public park. I prepared the design while working as a public service officer at the office. The site is compacted laterite fill, bordered by the river on three sides, with the village office and library at the entrance.
+The village government planned to turn the vacant lot beside its office into a public park. I prepared the design while working as village service staff at the office. The site is compacted laterite fill, bordered by the river on three sides, with the village office and library at the entrance.
 
 The site has good views of the river, especially in the late afternoon. However, the river is home to crocodiles, so the design had to keep a safe distance between visitors and the water.
 
