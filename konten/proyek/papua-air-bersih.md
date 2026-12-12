@@ -15,6 +15,14 @@ sampul: gambar/papua-air-bersih/peresmian-pilot-project.jpg
 
 The Lereh Transmigration Area in Yapsi District consists of six transmigration settlement units and three indigenous Papuan villages, with 8,025 residents across 1,166 km². The 2025 Patriot Expedition team found that the piped water network previously built by the government was no longer working and that no village had a body to manage its water supply. Team 13 of the 2026 ITB Patriot Expedition followed up on these findings.
 
+## My role
+
+I took part in all stages of the project:
+
+- Primary data collection through observation, interviews, and questionnaires
+- Processing and compiling survey results and field findings for the reports and pilot project planning
+- Coordination with the district and regency governments and local communities
+
 ## Data collection
 
 - Household questionnaire survey of 318 respondents in nine villages
@@ -29,9 +37,12 @@ The survey showed that more than 97% of households had no access to piped water.
 
 ## Output 1: Clean Water Supply Masterplan for Yapsi District, 2026–2046
 
-The masterplan applies the Jayapura Regency Drinking Water Supply System Master Plan (RISPAM) at the area level and serves as the technical basis for the pilot project. I prepared the land use plan map of Yapsi District for this document.
+The masterplan covers existing conditions, water demand projections to 2046, raw water sources, service zoning and technology selection, phasing, funding, and local management. It divides Yapsi District into five service zones: three new gravity-fed systems drawing on rivers at the foot of the hills, and two rehabilitated government networks. Construction is phased in four five-year stages, reaching full coverage by 2046. Until the piped network arrives, villages are served by community-scale options such as rainwater harvesting and household water filters. The masterplan also served as the technical basis for the pilot project.
 
-![Land use plan map of Yapsi District (ArcGIS)](gambar/papua-air-bersih/peta-pola-ruang-yapsi.jpg)
+![Clean water service zone plan of Yapsi District](gambar/papua-air-bersih/peta-zona-pelayanan-yapsi.jpg)
+
+![Planned service coverage by stage, 2026–2046](gambar/papua-air-bersih/grafik-cakupan-pelayanan.jpg)
+![Land use plan map of Yapsi District](gambar/papua-air-bersih/peta-pola-ruang-yapsi.jpg)
 
 ## Output 2: Clean water pilot project in Bumi Sahaja Village
 
