@@ -19,7 +19,7 @@ The Lereh Transmigration Area in Yapsi District consists of six transmigration s
 
 - Household questionnaire survey of 318 respondents in nine villages
 - Field observation, measurement, and mapping
-- Water quality testing with the Papua Regional Health Laboratory
+- Water quality testing at the Papua Provincial Health Laboratory (Labkesda)
 - Focus group discussions (FGD) at the district level (7 September 2026) and the regency level (13 October 2026)
 
 The survey showed that more than 97% of households had no access to piped water.

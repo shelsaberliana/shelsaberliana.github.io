@@ -11,11 +11,18 @@ sampul: gambar/ekspedisi-patriot-kaltara/sampul-laporan.jpg
 
 ## Context
 
-The Salimbatu Transmigration Area covers 13 settlement units across three districts, plus five villages around Tanjung Selor. It is designated a National Priority Transmigration Area in the 2025 National Medium-Term Development Plan (RPJMN) and is linked to the Delta Kayan Food Estate program.
+The Salimbatu Transmigration Area consists of 13 settlement units (SP) located in three districts and five villages and urban villages of Bulungan Regency. It is designated a National Priority Transmigration Area in the 2025 National Medium-Term Development Plan (RPJMN) and is linked to the Delta Kayan Food Estate program.
+
+## My role
+
+- Field surveys of physical, social, infrastructure, settlement, and public facility conditions in the transmigration area
+- Primary data collection through observation, interviews, and field documentation
+- Drone mapping to support the analysis of area conditions
+- Basic site analysis and inventory of public facilities, basic services, and settlements
 
 ## Output
 
-The main output is a policy recommendation report, *Evaluation of Physical Conditions, Infrastructure, and Basic Services as a Basis for Developing the Salimbatu Transmigration Area*. As a team member, I contributed to the report, which covers:
+The main output is a policy recommendation report, *Evaluation of Physical Conditions, Infrastructure, and Basic Services as a Basis for Developing the Salimbatu Transmigration Area*. The report covers:
 
 - Field data from interviews, focus group discussions, and site observation
 - Mapping of schools, health services, and other basic services
